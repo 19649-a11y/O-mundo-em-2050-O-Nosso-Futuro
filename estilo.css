@@ -1,0 +1,55 @@
+/* estilo simples */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f0e8;
+  color: #222;
+  margin: 0;
+}
+.cabecalho {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.cabecalho h1 { margin: 0; }
+.cabecalho p { margin: 5px 0 0 0; }
+.menu {
+  background-color: #ccc;
+  text-align: center;
+  padding: 10px;
+}
+.menu a {
+  color: black;
+  margin: 0 5px;
+}
+.conteudo {
+  width: 80%;
+  max-width: 800px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+  border: 1px solid #999;
+}
+.galeria img {
+  width: 45%;
+  min-height: 120px;
+  background-color: #ddd;
+  border: 1px solid #999;
+  margin: 5px;
+}
+input, textarea { max-width: 100%; }
+.rodape {
+  background-color: #444;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+.rodape a { color: white; }
+
+/* versao telemovel */
+@media (max-width: 600px) {
+  .conteudo { width: 90%; padding: 10px; }
+  .menu a { display: block; margin: 5px 0; }
+  .galeria img { width: 100%; }
+}
